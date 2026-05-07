@@ -9,6 +9,9 @@
     justify-content: space-between;
     padding-left: 5rem;
     padding-right: 6rem;
+    display: flex;
+    justify-content: center;
+    gap:7rem;
 }
 .developer{
     font-size: 1.5rem;
@@ -33,7 +36,7 @@
 }
 .social{
     display: flex;
-    flex-direction: column;
+
     gap: 0.7rem;
     align-items: baseline;
     font-size: 1.6rem;

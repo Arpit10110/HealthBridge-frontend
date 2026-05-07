@@ -7,12 +7,12 @@ import "./Footer.css"
 const Footer = () => {
   return (
     <div className='Footer-Main'>
-      <div className="developer">
-        <h4>Developer-Arpit Agrahari</h4>
+      {/* <div className="developer">
+        <h4>Developer-Rahul Kumar</h4>
         <h4><a href="mailto:omagrahri55@gmail">E-mail-omagrahri55@gmail</a></h4>
         <h4><a href="tel:+918840689883">Phone-8840689883</a></h4>
         <h4>Location-Delhi,India</h4>
-      </div>
+      </div> */}
       <h2>Copyright © www.HealthBridge.com all rights are reserved!!!</h2>
       <div className="social">
         <div className="media"><FacebookIcon className='Icon' /><a href='https://www.facebook.com/arpit.agrahari.5'>Facebook</a></div>
